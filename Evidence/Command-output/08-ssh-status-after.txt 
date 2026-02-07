@@ -1,0 +1,18 @@
+ssh.service - OpenBSD Secure Shell server
+     Loaded: loaded (/usr/lib/systemd/system/ssh.service; enabled; preset: enabled)
+     Active: active (running) since Sat 2026-02-07 00:36:09 UTC; 5s ago
+TriggeredBy: ● ssh.socket
+       Docs: man:sshd(8)
+             man:sshd_config(5)
+    Process: 3763 ExecStartPre=/usr/sbin/sshd -t (code=exited, status=0/SUCCESS)
+   Main PID: 3765 (sshd)
+      Tasks: 1 (limit: 4547)
+     Memory: 1.1M (peak: 1.4M)
+        CPU: 17ms
+     CGroup: /system.slice/ssh.service
+             └─3765 "sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups"
+
+Feb 07 00:36:09 linux-hardening-lab systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Feb 07 00:36:09 linux-hardening-lab sshd[3765]: Server listening on 0.0.0.0 port 22.
+Feb 07 00:36:09 linux-hardening-lab sshd[3765]: Server listening on :: port 22.
+Feb 07 00:36:09 linux-hardening-lab systemd[1]: Started ssh.service - OpenBSD Secure Shell server.

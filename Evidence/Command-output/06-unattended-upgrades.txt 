@@ -1,0 +1,10 @@
+unattended-upgrades.service - Unattended Upgrades Shutdown
+     Loaded: loaded (/usr/lib/systemd/system/unattended-upgrades.service; enabled; preset: enabled)
+     Active: active (running) since Fri 2026-02-06 23:13:40 UTC; 1h 11min ago
+       Docs: man:unattended-upgrade(8)
+   Main PID: 1117 (unattended-upgr)
+      Tasks: 2 (limit: 4547)
+     Memory: 25.4M (peak: 25.6M)
+        CPU: 46ms
+     CGroup: /system.slice/unattended-upgrades.service
+             └─1117 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal

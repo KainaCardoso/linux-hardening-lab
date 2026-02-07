@@ -1,0 +1,12 @@
+BEFORE HARDENING:
+- Firewall inactive
+- SSH allowed password authentication
+- No brute-force protection
+- Automatic security updates disabled
+
+AFTER HARDENING:
+- UFW firewall enabled with deny-by-default policy
+- SSH hardened: no root login, key-based authentication only
+- Fail2ban protecting SSH from brute-force attacks
+- Automatic security updates enabled
+- Only required services exposed (SSH)

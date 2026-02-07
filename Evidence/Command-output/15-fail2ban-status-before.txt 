@@ -1,0 +1,15 @@
+fail2ban.service - Fail2Ban Service
+     Loaded: loaded (/usr/lib/systemd/system/fail2ban.service; enabled; preset: enabled)
+     Active: active (running) since Sat 2026-02-07 01:01:31 UTC; 30s ago
+       Docs: man:fail2ban(1)
+   Main PID: 4678 (fail2ban-server)
+      Tasks: 5 (limit: 4547)
+     Memory: 26.6M (peak: 27.1M)
+        CPU: 183ms
+     CGroup: /system.slice/fail2ban.service
+             └─4678 /usr/bin/python3 /usr/bin/fail2ban-server -xf start
+
+Feb 07 01:01:31 linux-hardening-lab systemd[1]: Started fail2ban.service - Fail2Ban Service.
+Feb 07 01:01:31 linux-hardening-lab fail2ban-server[4678]: 2026-02-07 01:01:31,043 fail2ban.configreader   [4678…'auto'
+Feb 07 01:01:31 linux-hardening-lab fail2ban-server[4678]: Server ready
+Hint: Some lines were ellipsized, use -l to show in full.

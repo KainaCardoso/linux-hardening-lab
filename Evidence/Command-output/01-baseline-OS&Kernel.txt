@@ -1,0 +1,7 @@
+Distributor ID:   Ubuntu
+Description:   Ubuntu 24.04.3 LTS
+Release: 24.04
+Codename: noble
+
+
+Linux linux-hardening-lab 6.8.0-100-generic #100-Ubuntu SMP PREEMPT_DYNAMIC Tue Jan 13 16:39:21 UTC 2026 aarch64 aarch64 aarch64 GNU/Linux

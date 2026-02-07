@@ -1,0 +1,24 @@
+ssh kaina@172.16.110.135
+Welcome to Ubuntu 24.04.3 LTS (GNU/Linux 6.8.0-100-generic aarch64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/pro
+
+ System information as of Sat  7 Feb 00:51:07 UTC 2026
+
+  System load:  0.01               Temperature:             29.9 C
+  Usage of /:   46.5% of 13.16GB   Processes:               175
+  Memory usage: 6%                 Users logged in:         1
+  Swap usage:   0%                 IPv4 address for enp2s0: 172.16.110.135
+
+
+Expanded Security Maintenance for Applications is not enabled.
+
+0 updates can be applied immediately.
+
+Enable ESM Apps to receive additional future security updates.
+See https://ubuntu.com/esm or run: sudo pro status
+
+
+Last login: Sat Feb  7 00:48:48 2026 from 172.16.110.1

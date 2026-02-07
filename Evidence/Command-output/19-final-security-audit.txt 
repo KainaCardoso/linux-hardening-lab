@@ -1,0 +1,76 @@
+===== SYSTEM INFO =====
+No LSB modules are available.
+Distributor ID: Ubuntu
+Description:    Ubuntu 24.04.3 LTS
+Release:    24.04
+Codename:   noble
+Linux linux-hardening-lab 6.8.0-100-generic #100-Ubuntu SMP PREEMPT_DYNAMIC Tue Jan 13 16:39:21 UTC 2026 aarch64 aarch64 aarch64 GNU/Linux
+
+===== SSH STATUS =====
+● ssh.service - OpenBSD Secure Shell server
+     Loaded: loaded (/usr/lib/systemd/system/ssh.service; enabled; preset: enabled)
+     Active: active (running) since Sat 2026-02-07 00:48:30 UTC; 22min ago
+TriggeredBy: ● ssh.socket
+       Docs: man:sshd(8)
+             man:sshd_config(5)
+   Main PID: 4054 (sshd)
+      Tasks: 1 (limit: 4547)
+     Memory: 2.6M (peak: 3.7M)
+        CPU: 124ms
+     CGroup: /system.slice/ssh.service
+             └─4054 "sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups"
+
+Feb 07 00:48:30 linux-hardening-lab systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Feb 07 00:48:30 linux-hardening-lab sshd[4054]: Server listening on 0.0.0.0 port 22.
+Feb 07 00:48:30 linux-hardening-lab sshd[4054]: Server listening on :: port 22.
+Feb 07 00:48:30 linux-hardening-lab systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Feb 07 00:48:48 linux-hardening-lab sshd[4059]: Accepted publickey for kaina from 172.16.110.1 port 50434 ssh2:…aAIF0es
+Feb 07 00:48:48 linux-hardening-lab sshd[4059]: pam_unix(sshd:session): session opened for user kaina(uid=1000)…(uid=0)
+Feb 07 00:51:07 linux-hardening-lab sshd[4132]: Accepted publickey for kaina from 172.16.110.1 port 50438 ssh2:…aAIF0es
+Feb 07 00:51:07 linux-hardening-lab sshd[4132]: pam_unix(sshd:session): session opened for user kaina(uid=1000)…(uid=0)
+Hint: Some lines were ellipsized, use -l to show in full.
+
+===== SSH CONFIG =====
+PermitRootLogin no
+PubkeyAuthentication yes
+PasswordAuthentication no
+# PasswordAuthentication.  Depending on your PAM configuration,
+# the setting of "PermitRootLogin prohibit-password".
+# PAM authentication, then enable this but set PasswordAuthentication
+AllowUsers kaina
+
+===== FIREWALL (UFW) =====
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), disabled (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp (OpenSSH)           ALLOW IN    Anywhere                  
+22/tcp (OpenSSH (v6))      ALLOW IN    Anywhere (v6)             
+
+
+===== OPEN PORTS =====
+Netid     State      Recv-Q     Send-Q                  Local Address:Port           Peer Address:Port     Process     
+udp       UNCONN     0          0                          127.0.0.54:53                  0.0.0.0:*                    
+udp       UNCONN     0          0                       127.0.0.53%lo:53                  0.0.0.0:*                    
+udp       UNCONN     0          0               172.16.110.135%enp2s0:68                  0.0.0.0:*                    
+tcp       LISTEN     0          4096                    127.0.0.53%lo:53                  0.0.0.0:*                    
+tcp       LISTEN     0          4096                          0.0.0.0:22                  0.0.0.0:*                    
+tcp       LISTEN     0          4096                       127.0.0.54:53                  0.0.0.0:*                    
+tcp       LISTEN     0          4096                             [::]:22                     [::]:*                    
+
+===== FAIL2BAN STATUS =====
+Status
+|- Number of jail:  1
+`- Jail list:   sshd
+Status for the jail: sshd
+|- Filter
+|  |- Currently failed: 0
+|  |- Total failed: 0
+|  `- File list:    /var/log/auth.log
+`- Actions
+   |- Currently banned: 0
+   |- Total banned: 0
+   `- Banned IP list:
